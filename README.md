@@ -1,2 +1,2 @@
-# Online-voting-system
-One Step for digital India
+# Online-Voting-System
+ Created for educational purpose
